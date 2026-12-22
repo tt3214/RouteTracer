@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>RouteTracer</AssemblyName>
+    <RootNamespace>RouteTracer</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Route Tracer</Product>
+    <Description>Shows the route your internet traffic takes to a website or address, hop by hop, in plain English.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>
